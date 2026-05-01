@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RESERVAS DE RESTAURANTE</title>
+</head>
+
+<body>
+    <h1>RESERVA</h1>
+    <form action="app.php" method="post">
+        <label for="name">Nombre Completo</label>
+        <input type="text" name="name" id="name">
+        <span class="textoError"></span>
+        <label for="email">Correo Electronico</label>
+        <input type="email" name="email" id="email">
+        <span class="textoError"></span>
+        <label for="phone">Teléfono</label>
+        <input type="tel" name="phone" id="phone">
+        <span class="textoError"></span>
+        <label for="date">Fecha de reserva</label>
+        <input type="date" name="date" id="date">
+        <span class="textoError"></span>
+        <label for="counter">Número de Personas</label>
+        <input type="number" name="counter" id="counter">
+        <span class="textoError"></span>
+        <label for="shift">Turno</label>
+        <select name="shift" id="shift">
+            <option value="" selected disabled>==Seleccione un turno==</option>
+            <option value="comida">Comida</option>
+            <option value="cena">Cena</option>
+        </select>
+        <span class="textoError"></span>
+        <label for="area">Zona</label>
+        <select name="area" id="area">
+            <option value="" disabled selected>==Seleccione una zona==</option>
+            <option value="interior">Interior</option>
+            <option value="terraza">Terraza</option>
+        </select>
+        <span class="textoError"></span>
+        <label for="type">Tipo de menú</label>
+        <select name="type" id="type">
+            <option value="" selected disabled>==Seleccione un menu==</option>
+            <option value="estandar">Estandar</option>
+            <option value="vegetariano">Vegetariano</option>
+            <option value="infantil">Infantil</option>
+        </select>
+        <span class="textoError"></span>
+        <label for="special">Ocasion Especial</label>
+        <select name="special" id="special">
+            <option value="" disabled selected>==Seleccione una opcion==</option>
+            <option value="cumpleaños">Cumpleaños</option>
+            <option value="aniversario">Aniversario</option>
+            <option value="ninguna">Ninguna</option>
+        </select>
+        <span class="textoError"></span>
+        <label for="coment">Comentario</label>
+        <textarea name="coment" id="coment"></textarea>
+        <button type="submit">Enviar</button>
+    </form>
+
+
+
+</body>
+
+</html>
